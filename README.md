@@ -112,6 +112,19 @@ Dhruv.new.say_hi
 
 <br/>
 
+<!-- ═══════════ RECENT ACTIVITY FEED ═══════════ -->
+<h2 align="center">⚡ &nbsp;Recent GitHub Activity&nbsp; ⚡</h2>
+
+<!-- Auto-filled by the activity.yml workflow. Do not remove the markers. -->
+<div align="center">
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+</div>
+
+<br/>
+
 <!-- ═══════════ TROPHIES ═══════════ -->
 <h2 align="center">🏆 &nbsp;Trophy Cabinet&nbsp; 🏆</h2>
 
