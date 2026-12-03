@@ -47,7 +47,7 @@ Dhruv.new.say_hi
 <tr>
 <td>
 
-🔭 **Working on:** `your-cool-project` &nbsp;<sub>← EDIT</sub><br/>
+🔭 **Working on:** `aether-code — an open-source AI coding agent`<br/>
 🌱 **Learning:** `Next.js • System Design • DSA` &nbsp;<sub>← EDIT</sub><br/>
 🤝 **Looking to collaborate on:** `Open-source & web projects`<br/>
 💡 **Ask me about:** `JavaScript, Python, competitive programming`<br/>
@@ -66,7 +66,7 @@ Dhruv.new.say_hi
 
 <img src="https://img.shields.io/badge/-Languages-ff00cc?style=for-the-badge&labelColor=0d1117"/>
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,java&theme=dark" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=python,js,ts,rust,kotlin,php,cs&theme=dark" alt="languages"/>
 
 <br/><br/>
 <img src="https://img.shields.io/badge/-Frontend-7b2ff7?style=for-the-badge&labelColor=0d1117"/>
@@ -139,36 +139,23 @@ Dhruv.new.say_hi
 <!-- ═══════════ PROJECTS ═══════════ -->
 <h2 align="center">🚀 &nbsp;Featured Projects&nbsp; 🚀</h2>
 
-<!-- EDIT: replace REPO_NAME_1 / REPO_NAME_2 with your real repo names -->
 <div align="center">
 
-<a href="https://github.com/DhruvProgrammer/REPO_NAME_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=REPO_NAME_1&theme=radical&hide_border=true&bg_color=0d1117" alt="project 1"/>
+<a href="https://github.com/DhruvProgrammer/aether-code">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=aether-code&theme=radical&hide_border=true&bg_color=0d1117" alt="project 1"/>
 </a>
-<a href="https://github.com/DhruvProgrammer/REPO_NAME_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=REPO_NAME_2&theme=radical&hide_border=true&bg_color=0d1117" alt="project 2"/>
+<a href="https://github.com/DhruvProgrammer/artifical-aurora-VR">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=artifical-aurora-VR&theme=radical&hide_border=true&bg_color=0d1117" alt="project 2"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/DhruvProgrammer/REPO_NAME_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=REPO_NAME_3&theme=radical&hide_border=true&bg_color=0d1117" alt="project 3"/>
+<a href="https://github.com/DhruvProgrammer/photo-grading-skill">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=photo-grading-skill&theme=radical&hide_border=true&bg_color=0d1117" alt="project 3"/>
 </a>
-<a href="https://github.com/DhruvProgrammer/REPO_NAME_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=REPO_NAME_4&theme=radical&hide_border=true&bg_color=0d1117" alt="project 4"/>
+<a href="https://github.com/DhruvProgrammer/ddl-to-streaming-in-rust">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=ddl-to-streaming-in-rust&theme=radical&hide_border=true&bg_color=0d1117" alt="project 4"/>
 </a>
-
-</div>
-
-<br/>
-
-<!-- ═══════════ CONTRIBUTIONS ═══════════ -->
-<h2 align="center">💖 &nbsp;Contribution Graph&nbsp; 💖</h2>
-
-<div align="center">
-
-<!-- Works instantly, no setup needed -->
-<img src="https://ghchart.rshah.org/ff00cc/DhruvProgrammer" alt="Dhruv's contribution graph" width="95%"/>
 
 </div>
 
