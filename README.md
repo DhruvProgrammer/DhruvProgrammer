@@ -1,91 +1,47 @@
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6E40C9&center=false&vCenter=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Dhruv;Designer+%7C+Editor+%7C+Developer;Building+with+code%2C+pixels+%26+sound" alt="Typing SVG" />
+<h1><img src="./assets/dhruv-studio.webp" width="100%" alt="Dhruv. Designer, video editor, and indie developer"></h1>
 
-<div align="center">
+I’m Dhruv, based in India. Most days I move between a Premiere Pro timeline, an FL Studio session, and VS Code. One project that brought the edit and the code together was a street photograph I wanted to grade like a frame from *The Batman*.
 
-# 👋 Hey, I'm Dhruv
+## Gotham Market
 
-**Designer · Video Editor · Indie Developer**
+[![Matched crops from a street market photograph. The original on the left has warm daylight and bright signs. The Gotham grade on the right has deeper shadows, muted colours, and a darker foreground.](./assets/gotham-market.webp)](https://github.com/DhruvProgrammer/photo-grading-skill/tree/main/deliverables/gotham-market-v9)
 
-I split my time between visual storytelling and writing code.
-On one screen I'm editing in Premiere Pro or sculpting in Blender;
-on the other I'm wiring up a Node/TypeScript bot, training an ML
-model, or tweaking a WordPress theme.
+The white shirt in the foreground kept pulling my eye away from the stalls. In the ninth grade, I darkened the lower part of the frame separately. That let me keep some light on the signs without bringing the shirt back up. The Python toolkit records the settings and measures the result so I can reproduce the look.
 
-<img src="https://komarev.com/ghpvc/?username=DhruvProgrammer&style=flat-square&color=6E40C9" alt="profile views" />
+[See the full frames and grading notes](https://github.com/DhruvProgrammer/photo-grading-skill/tree/main/deliverables/gotham-market-v9) · [Explore the Python toolkit](https://github.com/DhruvProgrammer/photo-grading-skill)
 
----
+## Selected projects
 
-### 🎨 Creative Toolbox
+**[Aurora AR](https://github.com/DhruvProgrammer/artifical-aurora-VR)** · Kotlin, CameraX, OpenGL ES  
+Point an Android camera at the sky and see a simulated aurora over the live view. The app records the scene and the lights together as an MP4.
 
-**Graphic Design & Editing**
-- Logo Design — PixelLab, PicsArt
-- Photo Editing — Adobe Photoshop
-- Vector & Brand Work — Adobe Illustrator
+**[Aether](https://github.com/DhruvProgrammer/aether-code)** · TypeScript  
+An open-source coding agent that gives planning, implementation, and review distinct roles. It keeps track of the task across sessions.
 
-**Video & Audio Production**
-- Video Editing — Premiere Pro, KineMaster, CapCut
-- VFX & Motion — Blender, After Effects
-- Music Production — FL Studio
-- Audio Editing — Audacity
+**[AI Chatbot for Telegram](https://github.com/DhruvProgrammer/Ai-Chatbot-Telegram-Bot)** · Python, aiogram  
+A group assistant that can read a shared file, discuss an image, and publish a reply to Telegraph.
 
----
+**[Madara Coin Rewards](https://github.com/DhruvProgrammer/madara-coin-rewards)** · PHP, WordPress  
+A rewards plugin for manga sites using the Madara theme. Daily check-ins and coin purchases go through the same transaction ledger.
 
-### 💻 Technical Stack
+## In the studio
 
-**Languages & Scripting**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+| What I make | What I use |
+| --- | --- |
+| Logos, brand artwork, and photo edits | PixelLab and PicsArt for logos, Illustrator for vector work, Photoshop for photos |
+| Short films and motion graphics | Celtx and StudioBinder for scripts, Premiere Pro, KineMaster, and CapCut for edits, Blender and After Effects for motion |
+| Soundtracks and audio edits | FL Studio for music, Audacity for editing |
+| Bots, websites, and tools | Python, C#, C++, C, TypeScript, Node.js, VS Code, and WordPress |
 
-**Tools & Platforms**
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+Lately I’ve been running small machine learning experiments, exploring how Telegram and Discord bots handle conversations, and building [custom WordPress themes](https://github.com/DhruvProgrammer/MorimoFlix-Customized-Theme-wordPress). I also write short-film and feature scripts.
 
-**Currently Learning**
-- Machine Learning (fundamentals)
-- Script writing — Celtx, Studio Binder
-- Telegram / Discord bot development
+## Around GitHub
 
----
+[Browse my repositories](https://github.com/DhruvProgrammer?tab=repositories) · [See my contribution history](https://github.com/DhruvProgrammer) · [Ask me about a project](https://github.com/DhruvProgrammer/DhruvProgrammer/issues)
 
-### 🛠️ What I'm Building
+<details>
+<summary>Repository snapshot · 3 December 2026</summary>
 
-- 🤖 Telegram Bot Understanding
-- 🌐 WordPress sites & custom themes
-- � Toy ML experiments
-- 🎬 Short films, motion graphics, and music in FL Studio
+I have 31 public repositories in this snapshot. GitHub lists Python as the primary language for 10, C# for 4, and JavaScript for 4.
 
----
-
-### 📜 Scripting the Story
-
-Writing doesn't stop at code. I also draft short film and
-movie scripts in **Celtx** and **Studio Binder** — the same
-head-space as debugging, just with more dialogue.
-
----
-
-### 📊 GitHub in Numbers
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=DhruvProgrammer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvProgrammer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-<br/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=DhruvProgrammer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
----
-
-### 📫 Reach Me
-
-<p>
-  <a href="https://www.linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="mailto:brunogoyal2007@gmailcom"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/DhruvProgrammer"><img src="https://img.shields.io/badge/Portfolio-6E40C9?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-</p>
-
-<sub>⚡ Fun fact: I can edit a video, produce the soundtrack, and ship a bot — before lunch.</sub>
-
-</div>
+</details>
