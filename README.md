@@ -162,18 +162,6 @@ Dhruv.new.say_hi
 
 <br/>
 
-<!-- ═══════════ CONTRIBUTIONS ═══════════ -->
-<h2 align="center">💖 &nbsp;Contribution Graph&nbsp; 💖</h2>
-
-<div align="center">
-
-<!-- Works instantly, no setup needed -->
-<img src="https://ghchart.rshah.org/ff00cc/DhruvProgrammer" alt="Dhruv's contribution graph" width="95%"/>
-
-</div>
-
-<br/>
-
 <!-- ═══════════ CONNECT ═══════════ -->
 <h2 align="center">🌐 &nbsp;Let's Connect&nbsp; 🌐</h2>
 
