@@ -162,17 +162,13 @@ Dhruv.new.say_hi
 
 <br/>
 
-<!-- ═══════════ SNAKE ═══════════ -->
-<h2 align="center">🐍 &nbsp;Contribution Snake&nbsp; 🐍</h2>
+<!-- ═══════════ CONTRIBUTIONS ═══════════ -->
+<h2 align="center">💖 &nbsp;Contribution Graph&nbsp; 💖</h2>
 
 <div align="center">
 
-<!-- Needs the snake.yml workflow (included separately) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhruvProgrammer/DhruvProgrammer/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DhruvProgrammer/DhruvProgrammer/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake" src="https://raw.githubusercontent.com/DhruvProgrammer/DhruvProgrammer/output/github-contribution-grid-snake-dark.svg" width="95%"/>
-</picture>
+<!-- Works instantly, no setup needed -->
+<img src="https://ghchart.rshah.org/ff00cc/DhruvProgrammer" alt="Dhruv's contribution graph" width="95%"/>
 
 </div>
 
