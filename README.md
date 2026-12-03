@@ -103,61 +103,47 @@ Dhruv.new.say_hi
 
 <br/>
 
-<!-- ═══════════ ACTIVITY GRAPH ═══════════ -->
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DhruvProgrammer&bg_color=0d1117&color=00f2fe&line=ff00cc&point_color=ffffff&area=true&area_color=7b2ff7&hide_border=true&title_color=ff00cc" alt="activity graph" width="95%"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════ RECENT ACTIVITY FEED ═══════════ -->
-<h2 align="center">⚡ &nbsp;Recent GitHub Activity&nbsp; ⚡</h2>
-
-<!-- Auto-filled by the activity.yml workflow. Do not remove the markers. -->
-<div align="center">
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-</div>
-
-<br/>
-
-<!-- ═══════════ TROPHIES ═══════════ -->
-<h2 align="center">🏆 &nbsp;Trophy Cabinet&nbsp; 🏆</h2>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=DhruvProgrammer&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="trophies"/>
-
-</div>
-
-<br/>
-
 <!-- ═══════════ PROJECTS ═══════════ -->
 <h2 align="center">🚀 &nbsp;Featured Projects&nbsp; 🚀</h2>
 
-<div align="center">
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/DhruvProgrammer/aether-code">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=aether-code&theme=radical&hide_border=true&bg_color=0d1117" alt="project 1"/>
-</a>
-<a href="https://github.com/DhruvProgrammer/artifical-aurora-VR">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=artifical-aurora-VR&theme=radical&hide_border=true&bg_color=0d1117" alt="project 2"/>
-</a>
+### 🔮 [aether-code](https://github.com/DhruvProgrammer/aether-code)
+Free, open-source AI coding agent for any OpenAI-compatible API. Two-LLM routing, persistent memory and multi-agent verification.
 
-<br/>
+<img src="https://img.shields.io/badge/TypeScript-ff00cc?style=flat-square&logo=typescript&logoColor=white&labelColor=0d1117"/>
 
-<a href="https://github.com/DhruvProgrammer/photo-grading-skill">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=photo-grading-skill&theme=radical&hide_border=true&bg_color=0d1117" alt="project 3"/>
-</a>
-<a href="https://github.com/DhruvProgrammer/ddl-to-streaming-in-rust">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DhruvProgrammer&repo=ddl-to-streaming-in-rust&theme=radical&hide_border=true&bg_color=0d1117" alt="project 4"/>
-</a>
+</td>
+<td width="50%" valign="top">
 
-</div>
+### 🔮 [artifical-aurora-VR](https://github.com/DhruvProgrammer/artifical-aurora-VR)
+Android AR app that renders a simulated aurora borealis over the live camera feed, with a Sky Score for visibility.
+
+<img src="https://img.shields.io/badge/Kotlin-7b2ff7?style=flat-square&logo=kotlin&logoColor=white&labelColor=0d1117"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔮 [photo-grading-skill](https://github.com/DhruvProgrammer/photo-grading-skill)
+Deterministic photo colour grading: 3-way wheels, white balance, exposure and LUTs, with validated results.
+
+<img src="https://img.shields.io/badge/Python-00b4d8?style=flat-square&logo=python&logoColor=white&labelColor=0d1117"/>
+
+</td>
+<td width="50%" valign="top">
+
+### 🔮 [ddl-to-streaming-in-rust](https://github.com/DhruvProgrammer/ddl-to-streaming-in-rust)
+Paste a direct link and stream it in your browser with real byte-range seeking and nothing written to disk.
+
+<img src="https://img.shields.io/badge/Rust-ff6b35?style=flat-square&logo=rust&logoColor=white&labelColor=0d1117"/>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
